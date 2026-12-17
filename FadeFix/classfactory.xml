@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClassFactory>
+	<Version name="Volume after FX" version="1.0.0" vendor="CBApps"/>
+
+	<!-- Shows up as command "Audio | Insert Event FX (Volume after FX)" (keyboard shortcuts and macros) -->
+	<ScriptClass
+		classID="{6C1E2B7A-3F4D-4E8B-9A51-2D7C0F8E4B93}"
+		category="EditTask"
+		subCategory="AudioEdit"
+		name="Insert Event FX (Volume after FX)"
+		sourceFile="VolumeAfterFx.js"
+		functionName="createInstance">
+		<Attribute id="menuGroup" value="AudioProcess"/>
+		<Attribute id="arguments" value="..."/>
+	</ScriptClass>
+</ClassFactory>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Macro title="Melodyne (Volume after FX)" group="Event FX" description="Insert Melodyne as Event FX with Process Volume after Event Effects ON">
+	<CommandElement category="Audio" name="Insert Event FX (Volume after FX)">
+		<CommandArgument name="cid" value="{5653544D-6C70-676D-656C-6F64796E6520}"/>
+		<CommandArgument name="tail" value="0"/>
+	</CommandElement>
+</Macro>
